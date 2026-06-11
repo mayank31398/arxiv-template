@@ -106,11 +106,11 @@
 }
 
 \newcommand\authorlist{}
-\newcommand\authorformat[2][]{{\sffamily \bfseries #2$^{#1}$}}
+\newcommand\authorformat[2][]{{\sffamily \bfseries \mbox{#2$^{#1}$}}}
 \renewcommand\author[2][]{\addtolist[#1]{#2}{\authorlist}{\authorformat}{, }}
 
 \newcommand\affiliationlist{}
-\newcommand\affiliationformat[2][]{{\normalsize $^{#1}$#2}}
+\newcommand\affiliationformat[2][]{{\normalsize \mbox{$^{#1}$#2}}}
 \newcommand\affiliation[2][]{\addtolist[#1]{#2}{\affiliationlist}{\affiliationformat}{, }}
 
 \newcommand\contributionlist{}

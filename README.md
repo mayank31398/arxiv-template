@@ -15,7 +15,7 @@ A clean LaTeX template for writing research papers, adapted from Meta's paper te
 ## Usage
 
 1. Edit `paper.tex`:
-   - Set `\title{}`, `\author[]{}` (use matching markers like `[*]` for shared affiliations/contributions), `\affiliation[]{}`, `\contribution[]{}`, and `\abstract{}`.
+   - Set `\title{}`, `\author[]{}` (use matching markers like `[*]` for shared affiliations/contributions; put `\authorbreak` between two `\author` lines to start a new line of authors), `\affiliation[]{}`, `\contribution[]{}`, and `\abstract{}`.
    - Add correspondence emails via `\correspondence{...}` and `\email{...}`.
    - Add optional metadata rows (e.g. code/model links) via `\metadata[label]{value}`.
    - Write your paper content, and add references to `paper.bib`.

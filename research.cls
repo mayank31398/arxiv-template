@@ -107,7 +107,17 @@
 
 \newcommand\authorlist{}
 \newcommand\authorformat[2][]{{\sffamily \bfseries \mbox{#2$^{#1}$}}}
-\renewcommand\author[2][]{\addtolist[#1]{#2}{\authorlist}{\authorformat}{, }}
+% \authorbreak between two \author calls starts a new line of authors
+\newif\if@authorbreak
+\newcommand\authorbreak{\global\@authorbreaktrue}
+\renewcommand\author[2][]{%
+  \if@authorbreak
+    \global\@authorbreakfalse
+    \addtolist[#1]{#2}{\authorlist}{\authorformat}{\par}%
+  \else
+    \addtolist[#1]{#2}{\authorlist}{\authorformat}{, }%
+  \fi
+}
 
 \newcommand\affiliationlist{}
 \newcommand\affiliationformat[2][]{{\normalsize \mbox{$^{#1}$#2}}}
